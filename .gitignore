@@ -1,0 +1,38 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+env/
+venv/
+ENV/
+
+# --- Terraform ---
+# Ignora el directorio de trabajo (donde están los providers instalados)
+.terraform/
+
+# Ignora los archivos de estado (CONTIENEN DATOS SENSIBLES)
+*.tfstate
+*.tfstate.*
+
+# Ignora archivos de variables que podrían tener secretos (si llegas a crear terraform.tfvars)
+*.tfvars
+*.tfvars.json
+
+# Ignora logs de errores y archivos temporales de bloqueo
+.terraform.tfstate.lock.info
+crash.log
+
+# --- Entorno y Secretos ---
+# ¡IMPORTANTE! Nunca subas tu archivo .env
+.env
+.env.*
+
+# --- Sistema Operativo ---
+.DS_Store
+Thumbs.db
+
+# --- Docker ---
+# Generalmente no se ignoran los .dockerignore, pero si generas logs de docker:
+*.log
